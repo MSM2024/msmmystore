@@ -1,7 +1,7 @@
 {
   "name": "msmmystore-final",
   "version": "3.0.0",
-  "description": "MSM My Store - Portal oficial msmmystore.com con ELIANA IA oficial selva cascada, ZAFIRO, legal completo, ecosistema 10 m\u00f3dulos, PWA",
+  "description": "MSM My Store - Portal oficial msmmystore.com con ELIANA IA oficial selva cascada, ZAFIRO, legal completo, ecosistema 10 módulos, PWA",
   "scripts": {
     "dev": "next dev -p 3000",
     "build": "next build",
@@ -10,9 +10,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "next": "15.1.0",
-    "react": "19.0.0",
-    "react-dom": "19.0.0",
+    "next": "^15.5.29",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "@supabase/supabase-js": "2.45.4",
     "@supabase/ssr": "0.5.1",
     "openai": "4.70.0",
@@ -31,6 +31,6 @@
     "postcss": "8.4.49",
     "autoprefixer": "10.4.20",
     "eslint": "9.18.0",
-    "eslint-config-next": "15.1.0"
+    "eslint-config-next": "^15.5.29"
   }
 }
